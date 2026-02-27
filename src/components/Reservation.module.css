@@ -1,0 +1,148 @@
+.reservationSection {
+    background: var(--color-black);
+    color: var(--color-white);
+    padding: 8rem 5%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background: var(--color-dark-gray);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.formContainer {
+    padding: 5rem 4rem;
+}
+
+.header {
+    margin-bottom: 3rem;
+}
+
+.subtitle {
+    color: var(--color-gold);
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-family: var(--font-title);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.inputGroup {
+    width: 100%;
+}
+
+.input,
+.select {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.input:focus,
+.select:focus {
+    outline: none;
+    border-color: var(--color-gold);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.select {
+    appearance: none;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D4AF37' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+.errorMessage {
+    color: #ff4d4d;
+    font-size: 0.9rem;
+    margin-bottom: -0.5rem;
+}
+
+.successMessage {
+    padding: 2rem;
+    background: rgba(212, 175, 55, 0.1);
+    border: 1px solid var(--color-gold);
+    border-radius: 5px;
+    text-align: center;
+}
+
+.successMessage h3 {
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.imageContainer {
+    height: 100%;
+}
+
+.resImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsive */
+@media screen and (max-width: 960px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .imageContainer {
+        height: 400px;
+        display: none;
+        /* Hide on small screens to focus on form */
+    }
+
+    .formContainer {
+        padding: 3rem 2rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+}
